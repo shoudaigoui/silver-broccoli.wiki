@@ -8,11 +8,13 @@ On s'est mis d'accord pour faire une architecture qui est la forme d'une MIPS.
 
 Est-ce qu'on choisit de faire un micro-processeur compatible MIPS ? Ou faire une MIPS avec des modifications qui nous semblent intelligentes ?
 
-*Choix de la taille des mots, raison
+Ce que nous devons choisir :
 
-*Mémoire (taille, indexation)
+* Choix de la taille des mots, raison
 
-*Caches ? Pour quelles parties du programme ? Taille ?
+* Mémoire (taille, indexation)
+
+* Caches ? Pour quelles parties du programme ? Taille ?
 
 # Programme de montre digital
 
