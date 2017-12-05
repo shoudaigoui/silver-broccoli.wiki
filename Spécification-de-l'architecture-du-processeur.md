@@ -6,6 +6,8 @@ On choisira quel simulateur on utilisera quand on aura eu des retours de Timothy
 
 On s'est mis d'accord pour faire une architecture qui est la forme d'une MIPS.
 
+On se basera sur la version MIPS 1 pour coder notre micro-processeur.
+
 Est-ce qu'on choisit de faire un micro-processeur compatible MIPS ? Ou faire une MIPS avec des modifications qui nous semblent intelligentes ?
 
 On pourrait rajouter des opérations qui nous semblent intéressantes (Subi : soustraction immédiate...)
@@ -15,9 +17,9 @@ Qui servira en fait juste à afficher les chiffres de l'heure qui défile et des
 
 Ce que nous devons choisir :
 
-* Choix de la taille des mots, raison
+* Choix de la taille des mots, raison : 32 bits (sinon après c'est trop pour ce qu'on veut en faire et 16 bits c'est trop peu pour contenir des instructions intéressantes).
 
-* Mémoire (taille, indexation)
+* Mémoire (taille, indexation) 
 
 * Caches ? Pour quelles parties du programme ? Taille ?
 
