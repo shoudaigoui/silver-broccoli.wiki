@@ -19,13 +19,15 @@ Ce que nous devons choisir :
 
 * Choix de la taille des mots, raison : 32 bits (sinon après c'est trop pour ce qu'on veut en faire et 16 bits c'est trop peu pour contenir des instructions intéressantes).
 
-* Mémoire (taille, indexation) 
+* Mémoire (taille, indexation) : contient le programme, peut être la partie graphique et les mots clés des différents calendriers.
 
-* Caches ? Pour quelles parties du programme ? Taille ?
+* Caches ? Pour quelles parties du programme ? Taille ? : Il nous faudra des caches ou registres spéciaux pour retenir les secondes, les minutes, les heures, les jours (de la semaine, numero), les mois (de même), les années.
 
 # Programme de montre digital
 
 A faire plus tard
+
+Il nous faut deux modes : un mode de défilement le plus rapide possible et un mode de défilement normal.
 
 # Fonctionnalité en plus
 
