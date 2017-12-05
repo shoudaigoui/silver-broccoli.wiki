@@ -23,6 +23,12 @@ Ce que nous devons choisir :
 
 * Caches ? Pour quelles parties du programme ? Taille ? : Il nous faudra des caches ou registres spéciaux pour retenir les secondes, les minutes, les heures, les jours (de la semaine, numero), les mois (de même), les années.
 
+# Modifications de la MIPS dans notre projet
+
+On pourrait rajouter une opération Subi, des opérations modulo 24,60 aussi.
+
+On pourrait réserver certains registres pour garder en mémoire très proche les heures, date ect...
+
 # Programme de montre digital
 
 A faire plus tard
