@@ -8,6 +8,11 @@ On s'est mis d'accord pour faire une architecture qui est la forme d'une MIPS.
 
 Est-ce qu'on choisit de faire un micro-processeur compatible MIPS ? Ou faire une MIPS avec des modifications qui nous semblent intelligentes ?
 
+On pourrait rajouter des opérations qui nous semblent intéressantes (Subi : soustraction immédiate...)
+
+On devra sûrement aussi coder une petite partie qui fait du graphique (carte graphique).
+Qui servira en fait juste à afficher les chiffres de l'heure qui défile et des dates qui défilent.
+
 Ce que nous devons choisir :
 
 * Choix de la taille des mots, raison
