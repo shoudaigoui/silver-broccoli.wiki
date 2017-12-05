@@ -8,6 +8,14 @@ On s'est mis d'accord pour faire une architecture qui est la forme d'une MIPS.
 
 Est-ce qu'on choisit de faire un micro-processeur compatible MIPS ? Ou faire une MIPS avec des modifications qui nous semble intelligentes ?
 
+
+
 # Programme de montre digital
 
 A faire plus tard
+
+# Fonctionnalité en plus
+
+On voudrait coder des calendriers un peu spéciaux : calendriers républicain, grégorien, musulman, maya, égyptien, romain...
+
+Cette fonctionnalité va nous demander d'optimiser les opérations modulo
