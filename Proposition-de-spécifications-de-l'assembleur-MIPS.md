@@ -16,4 +16,6 @@ Les opérations seront appelées de la forme suivante : _op arg1,arg2,..._ avec 
 
 Les registres seront notés avec $, comme dans la documentation, et les constantes seront notées simplement par des entiers.
 
+Les constantes peuvent également être passées sous la forme 0b<binaire>.
+
 Il faudra éventuellement ajouter, dans l'assembleur et dans le processeur lui-même, la gestion de l'affichage, mais il faudra demander plus de détails sur ceci pendant la séance d'aide au projet de la rentrée. (9 janvier)
