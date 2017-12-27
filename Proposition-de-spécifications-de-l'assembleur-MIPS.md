@@ -19,3 +19,10 @@ Les registres seront notés avec $, comme dans la documentation, et les constant
 Les constantes peuvent également être passées sous la forme _0b\<binaire\>_.
 
 Il faudra éventuellement ajouter, dans l'assembleur et dans le processeur lui-même, la gestion de l'affichage, mais il faudra demander plus de détails sur ceci pendant la séance d'aide au projet de la rentrée. (9 janvier)
+
+Je propose également la convention suivante sur les extensions de fichiers :
+_.mj_   - Fichiers MiniJazz
+_.net_  - Net-lists
+_.mips_ - Assembleur MIPS
+_.rom_  - ROM à charger par notre processeur (généralement produite par l'assembleur)
+_.ram_  - RAM à charger par notre processeur
